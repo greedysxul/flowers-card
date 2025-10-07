@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Flowers</title>
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="Flowers">
+  <meta property="og:description" content="Una tarjeta de prueba para Twitter/X con la palabra Flowers.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://greedysxul.github.io/flowers-card/">
+  <meta property="og:image" content="https://greedysxul.github.io/flowers-card/imagen.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Flowers">
+  <meta name="twitter:description" content="Una tarjeta de prueba para Twitter/X con la palabra Flowers.">
+  <meta name="twitter:image" content="https://greedysxul.github.io/flowers-card/imagen.jpg">
+
+</head>
+<body>
+  <h1>Flowers</h1>
+  <p>Esta página está lista para usarse con Twitter/X Cards.</p>
+</body>
+</html>
